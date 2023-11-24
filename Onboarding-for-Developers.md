@@ -19,6 +19,7 @@ Note: Skip to "Daily Start-Up Guide" for returning users who have already comple
    1. Install python dependencies with `brew install openssl readline sqlite3 xz zlib tcl-tk`.
    1. Then you can install the python plugin through asdf with `asdf plugin add python`.
    1. Once the plugin is installed, you need to install a python version 3.8. Use `asdf install python 3.8.16` (or other 3.8.? version of choice).
+      - To see said versions, you can run `asdf list all python 3.8.` 
 
 1. node 16.8+ (but < 17), preferably installed via nvm (Node Package Manager) or 
    - (on windows, which maybe happens automatically) chocolatey:
@@ -75,6 +76,9 @@ Note: Skip to "Daily Start-Up Guide" for returning users who have already comple
         1. Use `dir` or `ls` to show the contents to make sure they were moved.
         1. Use `cd ..` to back up so you are in the directory containing the `CPR-Music-Backend` directory.
         1. Create a venv with `python3 -m venv venv-musiccpr`.
+           - Optionally set a local version of python within your repo with `asdf local python 3.8.X`, where `X` is the python version you wish to use.
+           - If this approach is taken, you can run any `python3` command/scripts with just `python` (i.e., instead of `python3 -m venv venv-musiccpr`, just '`python -m venv venv-musiccpr`.
+           - On windows, you may be able to run as, `py -m venv venv-musiccpr`, if you enabled this option during python installation (needs verification that this works when installed via version manager).
         1. cd down into the cloned repo again: `cd CPR-Music-Backend`.
    1. Activate venv. (Note that you may have to do this frequently/each time you start working on the project)
         - Windows - `..\venv-musiccpr\Scripts\activate.bat`.
