@@ -15,7 +15,8 @@ Note: Skip to "Daily Start-Up Guide" for returning users who have already comple
 1. [VS Code](https://code.visualstudio.com/)
 1. python 3.8 (not 3.9 or 3.10) (MAC and LINUX users for now)
    - as we are using an older version of python, it's useful to have a version manager such as asdf or pyenv
-   1. Install [asdf](https://asdf-vm.com/guide/getting-started.html). ***only for macOS/linux 
+   1. Install [asdf](https://asdf-vm.com/guide/getting-started.html). 
+       * _only for macOS/linux_
    1. Install python dependencies with `brew install openssl readline sqlite3 xz zlib tcl-tk`.
    1. Then you can install the python plugin through asdf with `asdf plugin add python`.
    1. Once the plugin is installed, you need to install a python version 3.8. Use `asdf install python 3.8.16` (or other 3.8.? version of choice).
