@@ -4,7 +4,7 @@
    - If you do not anticipate needing a different/up-to-date version of python for other projects, you can just install a [python 3.8.X](https://www.python.org/downloads/windows/)
    - Otherwise you should use [`pyenv-win`](https://pypi.org/project/pyenv-win/) or something like it. this guide uses `pyenv`:
      - **Note:** The following steps are predicated on not having a globally installed version of Python already. Pyenv will allow you to set a global python version, so it shouldn't hurt to uninstall your preexisting version so long as you remember to use Pyenv to install, then set that version globally with pyenv global X.X.X
-       - e.g., if you previously had python 3.11.8 on your machine, you can switch over to using pyenv by uninstalling Python3.11 and Python Launcher in "Apps > Installed Apps" in Windows settings, and then run: `pyenv install 3.11.8 ; pyenv global 3.11.8`
+       - e.g., if you previously had python 3.11.8 on your machine, you can switch over to using pyenv by uninstalling Python3.11 and Python Launcher in "Apps > Installed Apps" in Windows settings, and then run: `pyenv install 3.11.8 ; pyenv global 3.11.8` after following the pyenv install steps below
 
      - To install, launch powershell **with administrative privileges** then run this (one) command: `Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/pyenv-win/pyenv-win/master/pyenv-win/install-pyenv-win.ps1" -OutFile "./install-pyenv-win.ps1"; &"./install-pyenv-win.ps1"`
      - You may run into this error: `File C:\WINDOWS\system32\install-pyenv-win.ps1 cannot be loaded because running scripts is disabled on this
