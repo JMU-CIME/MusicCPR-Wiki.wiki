@@ -15,11 +15,11 @@
 1. Python dependencies
    - Run: `brew install openssl readline sqlite3 xz zlib tcl-tk`
 
-1.  If you don't have [git](https://git-scm.com) already, go *git* it 🤪
+1. If you don't have [git](https://git-scm.com) already, go *git* it 🤪
    - `brew install git`
    - [Github Desktop](https://desktop.github.com)
      - **Note for apple silicon:** make sure you select the Apple Silicon link that is somewhat hidden below the big purple download button
-
+  
 1. Python 3.12 using [asdf](https://asdf-vm.com)
     1. Install asdf:
        - `git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.14.0`
