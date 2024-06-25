@@ -28,16 +28,13 @@
     1. Now to actually install, run `asdf install python 3.12.4`
 
 1. Node 22.3.0
-   1. Install and configure [nvm](https://github.com/nvm-sh/nvm)
-      - Run `brew install nvm`
-      - Add nvm to your ~/.zshrc using the instructions that brew gives you after the install:
+   - Managed with asdf:
+      - Run the following commands:
       ```
-      export NVM_DIR="$HOME/.nvm"
-      [ -s "$(brew --prefix)/opt/nvm/nvm.sh" ] && \. "$(brew --prefix)/opt/nvm/nvm.sh" # This loads nvm
-      [ -s "$(brew --prefix)/opt/nvm/etc/bash_completion.d/nvm" ] && \. "$(brew --prefix)/opt/nvm/etc/bash_completion.d/nvm" # This loads nvm bash_completion
+      asdf plugin add nodejs
+      asdf install nodejs 22.3.0
       ```
-   2. Add version 22.3.0 to the list of managed versions
-      1. `nvm install 22.3.0`
+      - If you have a global version of `node` you'd like your machine to be running, you may set it by running the following: `asdf global nodejs <VERSION>`, assuming you installed that version with asdf already.
 
 1. The backend is scaffolded with [Postgres](https://www.postgresql.org/download/)
    - install by running:
