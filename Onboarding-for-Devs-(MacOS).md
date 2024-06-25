@@ -1,4 +1,7 @@
 ### Preliminaries
+
+**If** at any point during installation of the preliminaries, you run into issues with the `curl` command, ensure that running `which curl` returns `/usr/bin/curl`.
+
 1. Download [VSCode](https://code.visualstudio.com/Download)
 1. [Homebrew](https://brew.sh) if you don't have it
     - **IF you have an M1 Mac** and your computer 'inherited' homebrew from a non-M1 device you will likely need to reinstall homebrew:
@@ -11,6 +14,12 @@
    - `xcode-select --install`
 1. Python dependencies
    - Run: `brew install openssl readline sqlite3 xz zlib tcl-tk`
+
+1.  If you don't have [git](https://git-scm.com) already, go *git* it 🤪
+   - `brew install git`
+   - [Github Desktop](https://desktop.github.com)
+     - **Note for apple silicon:** make sure you select the Apple Silicon link that is somewhat hidden below the big purple download button
+
 1. Python 3.12 using [asdf](https://asdf-vm.com)
     1. Install asdf:
        - `git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.14.0`
@@ -22,13 +31,13 @@
        ```
        - Restart your terminal
        - If you are not using zsh or have issues, check installation steps [here](https://asdf-vm.com/guide/getting-started.html)
-    1. Add the Python plugin with `asdf plugin add python`
-    1. now you're able to install specific python versions. We want Python 3.12 though, so to see the list of available 3.12 releases, run `asdf list all python 3.12`
+    2. Add the Python plugin with `asdf plugin add python`
+    3. now you're able to install specific python versions. We want Python 3.12 though, so to see the list of available 3.12 releases, run `asdf list all python 3.12`
             - The rest of this guide assumes you have installed Python 3.12.4
-    1. Now to actually install, run `asdf install python 3.12.4`
+    4. Now to actually install, run `asdf install python 3.12.4`
 
 1. Node 22.3.0
-   - Managed with asdf:
+   - Managed with `asdf`:
       - Run the following commands:
       ```
       asdf plugin add nodejs
@@ -36,27 +45,22 @@
       ```
       - If you have a global version of `node` you'd like your machine to be running, you may set it by running the following: `asdf global nodejs <VERSION>`, assuming you installed that version with asdf already.
 
-1. The backend is scaffolded with [Postgres](https://www.postgresql.org/download/)
+1.  The backend is scaffolded with [Postgres](https://www.postgresql.org/download/)
    - install by running:
      - `brew install postgresql@14` 
      - then `brew install --cask pgadmin4`
 
-1. If you don't have [git](https://git-scm.com) already, go *git* it 🤪
-   - `brew install git`
-   - [Github Desktop](https://desktop.github.com)
-     - **Note for apple silicon:** make sure you select the Apple Silicon link that is somewhat hidden below the big purple download button
-
 1. Fork *both* project repositories:
    1. [Backend](https://github.com/Lab-Lab-Lab/CPR-Music-Backend)
-   1. [Frontend](https://github.com/Lab-Lab-Lab/CPR-Music)
+   2. [Frontend](https://github.com/Lab-Lab-Lab/CPR-Music)
 
 1. Clone your forks (not the upstream, i.e., **not** the Lab Lab Lab repos)
    1. You can find the appropriate URL by clicking on the green 'Code' button at the top right of your Github screen. Ensure that the 'Local' tab at the top is selected, and unless you have made github aware of any SSH keys, choose `HTTPS` and copy that link.
-   1. Use VSCode's source control features to clone:
+   2. Use VSCode's source control features to clone:
       - By following [this guide](https://code.visualstudio.com/docs/sourcecontrol/intro-to-git)
         - **Note:** you need not go past "Clone a repository locally" in the linked guide above.
       - **When selecting a folder on your computer for the clones, make a new folder to hold both clones**
-   1. Once cloned, run the following from a terminal within your clones' directories as a smoke test `git remote -v`
+   3. Once cloned, run the following from a terminal within your clones' directories as a smoke test `git remote -v`
       - Ensure that the outputted lines beginning with `origin` are followed by **your** fork's URL and not `...Lab-Lab-Lab/...`
 
 ### Backend Setup
