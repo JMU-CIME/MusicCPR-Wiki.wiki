@@ -45,7 +45,7 @@
       ```
       - If you have a global version of `node` you'd like your machine to be running, you may set it by running the following: `asdf global nodejs <VERSION>`, assuming you installed that version with asdf already.
 
-1.  The backend is scaffolded with [Postgres](https://www.postgresql.org/download/)
+1. The backend is scaffolded with [Postgres](https://www.postgresql.org/download/)
    - install by running:
      - `brew install postgresql@14` 
      - then `brew install --cask pgadmin4`
@@ -137,16 +137,17 @@
    - This will install all dependencies listed in `package.json` (and the dependencies' dependencies and so on... 🔄)
 
 1. Create a file in the root of the frontend called, `.env.local` and make the contents:
-```
-SECRET=idkjustpleasehavesomethingfortesting
-NEXTAUTH_URL="http://localhost:3000"
-```
+   ```
+   SECRET=idkjustpleasehavesomethingfortesting
+   NEXTAUTH_URL="http://localhost:3000"
+   ```
+1. To run the frontend, just run `npm run dev`
 
-1. Launch the whole thing
+### Launching it All
    1. Ensure the backend is still running, if not, run `python manage.py runserver` from within your backend clone
-   1. run `npm run dev`
-   1. In a browser (aka firefox 🦊), navigate to http://localhost:3000
-   1. Everything, *should* be wunderbar 
+   2. run `npm run dev`
+   3. In a browser (aka firefox 🦊), navigate to http://localhost:3000
+   4. Everything, *should* be wunderbar 
       - Celebrate 🥳
 
 ### Quotidian (Daily) Setup
