@@ -1,8 +1,6 @@
-## Preliminaries
-
 **Note:** *unless otherwise specified, commands listed in this guide are to be run in **Powershell**, run as **administrator***.
 
-### Requirements
+## Requirements
 1. Get C++ Build Tools from [this site](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
    1. Click the `Download Build Tools` button
    2. Run the installer, and then select C++ build tools in the window that comes up
@@ -65,7 +63,7 @@
     - enter a password when prompted, **and DO NOT FORGET IT**
     - choose port 5432
 
-### Backend Setup
+## Backend Setup
 1. Set up the database
    1. Launch pgadmin4, and in the Dashboard under Quick Links, click `Add New Server`
    2. Under the `General` tab, give the server a meaningful name, MusicCPR is probably a good one, and is how the rest of the guide will reference it.
@@ -135,7 +133,7 @@
       - The email address you provide need not be a "real" address
    5. ...And if that was error-free, cross them once more and run `python manage.py runserver`. If your output is free of errors, pat yourself on the back, ya done good.
 
-### Frontend Setup
+## Frontend Setup
 you're probably like, *how the !@#$ is there more???*. Thankfully, as long as you got the preliminaries, frontend setup is fairly trivial.
 
 1. Set the correct version of node
@@ -154,7 +152,7 @@ you're probably like, *how the !@#$ is there more???*. Thankfully, as long as yo
 
 And after all that, everything *should* be wunderbar 
 
-### Quotidian Setup
+## Quotidian Setup
 [quotidian?](https://www.merriam-webster.com/dictionary/quotidian)
 
 1. **Check that your fork is in sync**
