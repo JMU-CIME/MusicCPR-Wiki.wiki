@@ -23,11 +23,12 @@
 1. Python 3.12 using [asdf](https://asdf-vm.com)
     1. Install asdf:
        - `git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.14.0`
-       - Append to your `.zshrc` file: 
+       - Append to your `.zshrc` file by running: 
        ```
-       echo '\n. "$HOME/.asdf/asdf.sh"' >> ~/.zshrc
-       echo '\nfpath=(${ASDF_DIR}/completions $fpath)' >> ~/.zshrc
-       echo '\nautoload -Uz compinit && compinit' >> ~/.zshrc
+       printf "\n# asdf completions etc" >> ~/.zshrc
+       printf "\n. \"$HOME/.asdf/asdf.sh\"" >> ~/.zshrc
+       printf "\nfpath=(${ASDF_DIR}/completions $fpath)" >> ~/.zshrc
+       printf "\nautoload -Uz compinit && compinit" >> ~/.zshrc
        ```
        - Restart your terminal
        - If you are not using zsh or have issues, check installation steps [here](https://asdf-vm.com/guide/getting-started.html)
