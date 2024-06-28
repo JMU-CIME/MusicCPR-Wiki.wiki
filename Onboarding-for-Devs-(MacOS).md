@@ -28,7 +28,7 @@
        printf "\n# asdf completions etc" >> ~/.zshrc
        printf "\n. \"$HOME/.asdf/asdf.sh\"" >> ~/.zshrc
        printf "\nfpath=(${ASDF_DIR}/completions $fpath)" >> ~/.zshrc
-       printf "\nautoload -Uz compinit && compinit" >> ~/.zshrc
+       printf "\nautoload -Uz compinit && compinit\n" >> ~/.zshrc
        ```
        - Restart your terminal
        - If you are not using zsh or have issues, check installation steps [here](https://asdf-vm.com/guide/getting-started.html)
