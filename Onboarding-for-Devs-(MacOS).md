@@ -105,7 +105,7 @@
      1. `cd` back into your backend clone (try `cd -` to cd into the last directory)
 
 1. Activate the venv **note: you will need to do this frequently, i.e., each time you start working on the project**
-   - run source `../musenv/bin/activate`
+   - run `source ../musenv/bin/activate`
      - If the command is successful, your shell prompt should now be prefixed with `musenv` (assuming you chose the name `musenv` for your venv)
 
 1. Server Setup
