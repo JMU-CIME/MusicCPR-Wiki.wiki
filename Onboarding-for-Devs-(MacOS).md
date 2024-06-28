@@ -100,7 +100,7 @@
 
 1. Setting up the venv (Virtual Environment)
    - In your terminal:
-     1. `cd` to the **parent directory** of your backend clone
+     1. `cd ..` to the **parent directory** of your backend clone
      1. create your venv by running `python -m venv musenv`
      1. `cd` back into your backend clone (try `cd -` to cd into the last directory)
 
