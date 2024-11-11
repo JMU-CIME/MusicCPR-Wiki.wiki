@@ -58,7 +58,7 @@
     5. Verify the correct version of node is being used locally, by running `node --version`; Your output should should confirm the version you are using
 
 7. Postgres
-    - download and run the installer for postgresql 14.12 [here](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
+    - download and run the installer for postgresql >= 14.12 [here](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
     - select all 4 components during install
     - enter a password when prompted, **and DO NOT FORGET IT**
     - choose port 5432
