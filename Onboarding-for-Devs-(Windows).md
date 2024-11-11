@@ -88,7 +88,8 @@
       - **NOTE:** it is particularly important you run the `Activate.ps1` script in step (iii.) listed above from a Powershell instance.
   
 1. Fetch the `media` folder from a teammate
-   1. Paste it into your backend clone **within the telaband directory**
+[Media Folder](https://github.com/Lab-Lab-Lab/MCPR-Backend-Media)
+   1. Paste it into your backend clone **within the teleband directory**
    2. ensure that from the VSCode file explorer sidebar, the `media` folder is "greyed out"
 
 1. Install backend dependencies
