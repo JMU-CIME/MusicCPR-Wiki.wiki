@@ -54,8 +54,8 @@
     1. Install using an installation executable found [here](https://github.com/coreybutler/nvm-windows/releases)
     2. Post-installer, open a Powershell and run `nvm --version`, and ensure your output shows a version number of `nvm` and not an error. 
     3. With `nvm` installed, run `nvm install latest` in your Powershell.
-    4. Now within the parent directory of your two clones, or within the directory of your *frontend* clone if you chose not to keep the two clones in the same directory, run `nvm use 22.3.0`
-    5. Verify the correct version of node is being used locally, by running `node --version`; Your output should be: `v22.3.0`
+    4. Now within the parent directory of your two clones, or within the directory of your *frontend* clone if you chose not to keep the two clones in the same directory, look at the output and run the suggested version command
+    5. Verify the correct version of node is being used locally, by running `node --version`; Your output should should confirm the version you are using
 
 7. Postgres
     - download and run the installer for postgresql 14.12 [here](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
