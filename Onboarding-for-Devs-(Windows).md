@@ -127,7 +127,7 @@
          python -m pip install --upgrade Pillow
          python -m pip install --upgrade psycopg2
          ```
-   2. Once you have ***absolutely ensured you have completed/verified the above tasks and checks***, cross your fingers and run: `python -m pip install -r .\requirements\local.txt`
+   2. Once you have ***absolutely ensured you have completed/verified the above tasks and checks***, cross your fingers and run: `python -m pip install -r .\requirements.txt`
    3. If that was error-free, cross your fingers once again and run database migrations with, `python manage.py migrate`
    4. Make a superuser for the django admin pages by running `python manage.py createsuperuser` and follow the prompts
       - **DO NOT FORGET YOUR USERNAME AND PASSWORD**
